@@ -1,7 +1,7 @@
 {
-    "version": "0.0.1",
-    "updated": "12:11 08.12.2026",
-    "dictHash": "3f21bc0ca287433e8b81593cb10c232218fde618da4c9d66c9b580d0757a6af9",
+    "version": "0.2.0",
+    "updated": "2026-12-08 14:39:57",
+    "dictHash": "17a5d6c2a26afeb508692234d3036fe393ac48ba77b2223897a35386d3958be6",
     "dictionary": [
         {
             "name": "test kateg",
@@ -24,6 +24,16 @@
                 [
                     "test4",
                     "тест4",
+                    "noun"
+                ],
+                [
+                    "test5",
+                    "тест5",
+                    "noun"
+                ],
+                [
+                    "test6",
+                    "тест6",
                     "noun"
                 ]
             ]
